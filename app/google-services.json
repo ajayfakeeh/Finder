@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "415121322683",
+    "project_id": "finder-fdb39",
+    "storage_bucket": "finder-fdb39.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:415121322683:android:387333837ca386fdba2f9e",
+        "android_client_info": {
+          "package_name": "com.onbinary.finder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5QZ1rXSMIB0hrg8TeBtlcD8dIUG9YhWE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
